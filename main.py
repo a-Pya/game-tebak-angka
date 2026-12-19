@@ -12,7 +12,18 @@ while True:
 
     while kesempatan > 0:
 
-        tebakan = int(input("Masukkan tebakan: "))
+        while True:
+            try:
+                tebakan = int(input("Masukkan tebakan: "))
+
+                if tebakan < 1 or tebakan > 15:
+                    print("Angkanya harus antara 1-15, ya.\n")
+                    continue
+
+                break
+
+            except ValueError:
+                print("Input yang dimasukkan harus berupa angka, ya.\n")
 
         if tebakan == my_number:
             print("\nGOOD JOB!")
@@ -28,9 +39,9 @@ while True:
 
             else:
                 if tebakan < my_number:
-                    print("\nSorry, tapi angkaku lebih besar dari ini.")
+                    print("\nSori, tapi angkaku lebih besar dari ini.")
                 else:
-                    print("\nSorry, tapi angkaku lebih kecil dari ini.")
+                    print("\nSori, tapi angkaku lebih kecil dari ini.")
 
                 print(f"Ayo tebak lagi! Kesempatanmu masih {kesempatan}.\n")
 
