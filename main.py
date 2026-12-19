@@ -1,43 +1,50 @@
 import random
 
-my_number = random.randint(1, 15)
-kesempatan = 3
-berhasil = False
+while True:
+    my_number = random.randint(1, 15)
+    kesempatan = 3
+    berhasil = False
 
-print("==== CAN YOU GUESS MY NUMBER? ====\n")
+    print("==== CAN YOU GUESS MY NUMBER? ====\n")
 
-print("Aku menyimpan salah satu angka dari 1-15.")
-print("Kamu punya 3 kesempatan. Silakan tebak!\n")
+    print("Aku menyimpan salah satu angka dari 1-15.")
+    print("Kamu punya 3 kesempatan. Silakan tebak!\n")
 
-while kesempatan > 0:
+    while kesempatan > 0:
 
-    tebakan = int(input("Masukkan tebakan: "))
+        tebakan = int(input("Masukkan tebakan: "))
 
-    if tebakan == my_number:
-        print("\nGOOD JOB!")
-        print("Pinter banget! Kamu berhasil menebak angka yang aku simpan!")
-        berhasil = True
-        break
-
-    else:
-        kesempatan -= 1
-
-        if kesempatan == 0:
-            print("\nSori, tapi kesempatanmu dah habis!")
+        if tebakan == my_number:
+            print("\nGOOD JOB!")
+            print("Pinter banget! Kamu berhasil menebak angka yang aku simpan!")
+            berhasil = True
+            break
 
         else:
-            if tebakan < my_number:
-                print("\nSori, tapi angkaku lebih besar dari ini.")
+            kesempatan -= 1
+
+            if kesempatan == 0:
+                print("\nSori, kesempatanmu dah habis!")
+
             else:
-                print("\nSori, tapi angkaku lebih kecil dari ini.")
+                if tebakan < my_number:
+                    print("\nSorry, tapi angkaku lebih besar dari ini.")
+                else:
+                    print("\nSorry, tapi angkaku lebih kecil dari ini.")
 
-            print(f"Ayo tebak lagi! Kesempatanmu masih {kesempatan}.\n")
+                print(f"Ayo tebak lagi! Kesempatanmu masih {kesempatan}.\n")
 
-if not berhasil:
-    print("\nGAME OVER!")
-    print(f"\nSebenarnya, angka yang aku simpan adalah {my_number}, hehe.\n")
-    print("Tetap semangat, ya! Jangan menyerah, jangan berkecil hati.")
-    print("Silakan coba lagi di lain waktu!\n")
-    print("Menang atau kalah, itu hal yang wajar. Ini hanya permainan, kok!")
+    if not berhasil:
+        print("\nGAME OVER!")
+        print(f"Sebenarnya, angka yang aku simpan adalah {my_number}, hehe.\n")
+        print("Tetap semangat, ya! Jangan menyerah, jangan berkecil hati.")
+        print("Silakan coba lagi di lain waktu!\n")
+
+    main_lagi = input("Mau bermain lagi? (y/n): ").strip().lower()
+
+    if main_lagi != "y":
+        break
+
+    print("\nYuk, kita mulai permainan baru!\n")
 
 print("\nTerima kasih telah bermain, datang lagi, ya!")
