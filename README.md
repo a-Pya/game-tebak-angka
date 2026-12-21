@@ -3,13 +3,11 @@
 
 ## 1. Pendahuluan
 
-Game Tebak Angka merupakan permainan sederhana berbasis terminal yang dikembangkan menggunakan bahasa pemrograman Python.
+Game Tebak Angka merupakan permainan sederhana berbasis terminal yang dikembangkan menggunakan bahasa pemrograman Python. Permainan ini mengajak pemain untuk menebak angka rahasia yang dipilih secara acak oleh komputer dalam rentang 1 sampai 15.
 
-Dalam permainan ini, komputer akan memilih sebuah angka secara acak dari rentang 1 sampai 15. Pemain harus menebak angka tersebut dengan maksimal tiga kesempatan.
+Pemain diberikan tiga kesempatan untuk menebak angka yang benar. Selama permainan berlangsung, program akan memberikan petunjuk apabila tebakan terlalu besar atau terlalu kecil. Program juga dilengkapi dengan validasi input, penanganan kesalahan masukan, serta fitur bermain kembali agar pemain dapat memulai ronde baru tanpa menjalankan ulang program.
 
-Program memberikan petunjuk apabila tebakan pemain terlalu besar atau terlalu kecil. Jika seluruh kesempatan habis, program akan menampilkan angka rahasia yang telah dipilih komputer.
-
-Proyek ini dibuat sebagai penerapan pemrograman Python dan Version Control System (VCS) menggunakan Git dan GitHub.
+Proyek ini dikembangkan sebagai penerapan dasar pemrograman Python sekaligus praktik penggunaan Version Control System (VCS) melalui Git dan GitHub dalam proses pengembangan dan pengelolaan proyek.
 
 ## 2. Fitur Utama
 
