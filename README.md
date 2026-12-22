@@ -3,7 +3,7 @@
 
 ## 1. Deskripsi Program
 
-Game Tebak Angka merupakan permainan sederhana berbasis terminal yang dikembangkan menggunakan bahasa pemrograman Python. Permainan ini mengajak pemain untuk menebak angka rahasia yang dipilih secara acak oleh komputer dalam rentang 1 sampai 15.
+Game Tebak Angka merupakan permainan edukatif untuk menebak angka acak dari 1 sampai 15. Permainan ini mengajak pemain untuk menebak angka rahasia yang dipilih secara acak oleh komputer dalam rentang 1 sampai 15.
 
 Pemain diberikan tiga kesempatan untuk menebak angka yang benar. Selama permainan berlangsung, program akan memberikan petunjuk apabila tebakan terlalu besar atau terlalu kecil. Program juga dilengkapi dengan validasi input, penanganan kesalahan masukan, serta fitur bermain kembali agar pemain dapat memulai ronde baru tanpa menjalankan ulang program.
 
@@ -11,7 +11,7 @@ Proyek ini dikembangkan sebagai penerapan dasar pemrograman Python sekaligus pra
 
 ## 2. Fitur Utama
 
-Program Game Tebak Angka memiliki beberapa fitur berikut:
+Program Game Tebak Angka memiliki beberapa fitur berikut:a
 
 - **Random Number:** Menghasilkan angka rahasia secara acak dari 1 sampai 15.
 - **Limited Attempts:** Memberikan tiga kesempatan kepada pemain untuk menebak angka.
